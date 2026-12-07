@@ -1,5 +1,23 @@
 # @cloudflare/vite-plugin
 
+## 2.0.0-rc.11
+
+### Patch Changes
+
+- [#17256](https://github.com/cloudflare/workers-sdk/pull/17256) [`d68c236`](https://github.com/cloudflare/workers-sdk/commit/d68c236c0ef7ab43d2d1fe6f9c29adc303576f71) Thanks [@irvinebroque](https://github.com/irvinebroque)! - Match HTML asset paths case-sensitively in Vite development
+
+  On case-insensitive filesystems, `vite dev` could previously serve `public/page.html` for `/Page`, even though the same request does not match a deployed asset. The plugin now checks the case of each path segment for HTML in the project root and public directory, including requests through the assets binding.
+
+- [#17400](https://github.com/cloudflare/workers-sdk/pull/17400) [`f13dd0b`](https://github.com/cloudflare/workers-sdk/commit/f13dd0bda88affd773fc1279352053f0511aac5f) Thanks [@ericclemmons](https://github.com/ericclemmons)! - Only clean the Build Output directory when a build starts, not when the Vite config is resolved
+
+  The plugin deleted `.cloudflare/output` whenever the Vite config was resolved with the `build` command. Tools that resolve the config without building, such as Vite+ `vp lint`, `vp fmt` and `vp check`, deleted the output of the previous build, and a lint running in parallel with a build in CI could remove the build's output before it was deployed. The directory is now cleaned when the build starts.
+
+- Updated dependencies [[`a75bf21`](https://github.com/cloudflare/workers-sdk/commit/a75bf21d06ad552d06d1cf2c64ca6cf6812da0ce), [`da14a8d`](https://github.com/cloudflare/workers-sdk/commit/da14a8d0343f780d4ba9444e4a8ab0a12e57ff8e)]:
+  - miniflare@5.20261203.1-beta
+  - @cloudflare/build-output-utils@1.0.0-rc.9
+  - @cloudflare/config@1.0.0-rc.8
+  - @cloudflare/runtime-types@0.2.1
+
 ## 2.0.0-rc.10
 
 ### Patch Changes

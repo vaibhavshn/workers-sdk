@@ -1,5 +1,14 @@
 # @cloudflare/test-server
 
+## 0.1.5
+
+### Patch Changes
+
+- Updated dependencies [[`a75bf21`](https://github.com/cloudflare/workers-sdk/commit/a75bf21d06ad552d06d1cf2c64ca6cf6812da0ce), [`da14a8d`](https://github.com/cloudflare/workers-sdk/commit/da14a8d0343f780d4ba9444e4a8ab0a12e57ff8e)]:
+  - miniflare@5.20261203.1-beta
+  - @cloudflare/build-output-utils@1.0.0-rc.9
+  - @cloudflare/config@1.0.0-rc.8
+
 ## 0.1.4
 
 ### Patch Changes

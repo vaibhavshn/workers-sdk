@@ -1,5 +1,15 @@
 # @cloudflare/remote-bindings
 
+## 0.0.77
+
+### Patch Changes
+
+- Updated dependencies [[`61ffeea`](https://github.com/cloudflare/workers-sdk/commit/61ffeeaecf19fc66284b01d3966aa16b1986fd40), [`d80ceb5`](https://github.com/cloudflare/workers-sdk/commit/d80ceb572fc9528beb59e5f1bc30b071bedd2998), [`6785e9e`](https://github.com/cloudflare/workers-sdk/commit/6785e9e8f2f65c966e296e88ed7f268f73f71ed2), [`a75bf21`](https://github.com/cloudflare/workers-sdk/commit/a75bf21d06ad552d06d1cf2c64ca6cf6812da0ce), [`da14a8d`](https://github.com/cloudflare/workers-sdk/commit/da14a8d0343f780d4ba9444e4a8ab0a12e57ff8e)]:
+  - @cloudflare/deploy-helpers@0.33.2
+  - @cloudflare/workers-auth@0.19.5
+  - @cloudflare/workers-utils@0.62.1
+  - miniflare@5.20261203.1-beta
+
 ## 0.0.76
 
 ### Patch Changes
