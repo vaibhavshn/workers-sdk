@@ -109,6 +109,10 @@ interface BindingTypeMap<TBinding> {
 	media: MediaBinding;
 	"mtls-certificate": Fetcher;
 	"oidc-token": OidcTokenBinding;
+	"aws-credential": AwsCredentialBinding;
+	"gcp-credential": GcpCredentialBinding;
+	"anthropic-credential": AnthropicCredentialBinding;
+	"openai-credential": OpenAiCredentialBinding;
 	"rate-limit": RateLimit;
 	r2: R2Bucket;
 	"realtime-kit": RealtimeKitBinding;

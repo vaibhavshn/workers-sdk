@@ -461,4 +461,5 @@ export const defaultWranglerConfig: Config = {
 	vpc_services: [],
 	vpc_networks: [],
 	oidc_tokens: [],
+	federated_credentials: [],
 };

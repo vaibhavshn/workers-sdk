@@ -29,6 +29,10 @@ import type {
 	MediaBinding,
 	MtlsCertificateBinding,
 	OidcTokenBinding,
+	AwsCredentialBinding,
+	GcpCredentialBinding,
+	AnthropicCredentialBinding,
+	OpenAiCredentialBinding,
 	PipelineBinding,
 	QueueBinding,
 	R2Binding,
@@ -126,6 +130,10 @@ type Binding =
 	| MediaBinding
 	| MtlsCertificateBinding
 	| OidcTokenBinding
+	| AwsCredentialBinding
+	| GcpCredentialBinding
+	| AnthropicCredentialBinding
+	| OpenAiCredentialBinding
 	| PipelineBinding
 	| QueueBinding
 	| R2Binding
